@@ -39,7 +39,7 @@ Storage: libSQL (local `mastra.db`). Same DB for conversations and vectors.
 ```bash
 cp .env.example .env   # Add MISTRAL_API_KEY (free: console.mistral.ai/api-keys/)
 npm install
-rm -f mastra.db && npm run seed   # Re-seed (embedding dims changed)
+npm run seed
 npm run dev            # Mastra Studio
 ```
 
