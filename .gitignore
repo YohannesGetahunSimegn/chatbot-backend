@@ -1,0 +1,13 @@
+.env
+.env.local
+.env.*.local
+.mastra
+node_modules
+dist
+build
+mastra.db
+mastra.db-shm
+mastra.db-wal
+.DS_Store
+*.log
+coverage

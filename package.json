@@ -1,0 +1,26 @@
+{
+  "name": "family-chatbot-backend",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "seed": "npx tsx src/mastra/scripts/seed-assessments.ts"
+  },
+  "dependencies": {
+    "@mastra/core": "latest",
+    "@mastra/evals": "latest",
+    "@mastra/libsql": "latest",
+    "@mastra/memory": "latest",
+    "@mastra/rag": "latest",
+    "ai": "^5.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.0.0",
+    "mastra": "latest",
+    "tsx": "^4.0.0"
+  }
+}
